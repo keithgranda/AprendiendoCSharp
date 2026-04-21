@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Calculadora/Calculadora.csproj" />
+  <Project Path="../CalificacionEstudiante/CalificacionEstudiante.csproj" Id="2d989c27-88e2-4a43-945e-6c9b7cbab91a" />
+  <Project Path="../MayorDeEdad/MayorDeEdad.csproj" Id="e86629c5-a2da-4d66-b188-6db95a934f33" />
+  <Project Path="MiPrimerPrograma.csproj" />
+</Solution>
